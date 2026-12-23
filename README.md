@@ -1,14 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-oscuro.svg">
-  <img src="banner-claro.svg" alt="Maxi González, desarrollador junior en Sevilla. Java, Spring Boot, Angular y Python. Busco equipo." width="100%">
+  <img src="banner-claro.svg" alt="Maxi González, desarrollador junior en Sevilla. Java, Spring Boot, Angular y Python." width="100%">
 </picture>
 
 ## 👋 Sobre mí
 
 - 🎓 Terminé **DAM** en 2026.
 - 💼 He hecho **prácticas en dos empresas**, la última en remoto, trabajando en backend, web y Android.
-- 🎮 Juego al League of Legends en equipos amateur, y de ahí salió el proyecto en el que estoy ahora.
 - 🌱 Estoy aprendiendo **Angular y TypeScript**.
+- 🤖 Me interesa mucho la IA y la uso como herramienta al programar. Las decisiones las tomo yo, y reviso todo lo que genera hasta entenderlo y asegurarme de que está bien hecho.
 - 📍 **Busco mi primer empleo como desarrollador**, en remoto, o híbrido o presencial en Sevilla.
 
 ## 🛠️ Con qué trabajo
@@ -53,9 +53,7 @@
   <img src="img/stack/odoo.svg" alt="Odoo" height="34">
 </p>
 
-Programo con ayuda de IA y compruebo lo que genera con pruebas.
-
-## ⚔️ Partida en curso
+## 🚀 Proyecto actual
 
 ### [Gestor de torneos](https://github.com/Maaxii00/gestor-torneos)
 
@@ -67,7 +65,7 @@ Lo más difícil ha sido el desempate. Cuando empatan varios equipos, hay que ir
 
 `Java 21` `Spring Boot` `Angular` `TypeScript` `MySQL` `GitHub Actions`
 
-## 🏆 Partidas terminadas
+## 📂 Otros proyectos
 
 <table>
   <tr>
@@ -110,7 +108,7 @@ Lo más difícil ha sido el desempate. Cuando empatan varios equipos, hay que ir
 
 ## 📫 Contacto y enlaces
 
-¿Te falta un jugador en el equipo? Hablemos.
+Si crees que puedo encajar en tu empresa, escríbeme.
 
 <p>
   <a href="https://www.linkedin.com/in/maxi-gonzalez-segura-dev"><img src="img/stack/linkedin.svg" alt="Escríbeme en LinkedIn" height="44"></a>
